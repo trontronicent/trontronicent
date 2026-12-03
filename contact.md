@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://raleigh-quit-holes-ist.trycloudflare.com
+- **URL:** https://provision-types-eva-actively.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-11-29T18:06:52.194Z
+- **Updated (UTC):** 2026-12-03T22:26:18.585Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
