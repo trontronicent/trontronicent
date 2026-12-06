@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://radical-golf-interim-techrepublic.trycloudflare.com
+- **URL:** https://temporarily-air-semi-volt.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-06T01:26:20.683Z
+- **Updated (UTC):** 2026-12-06T21:30:17.657Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
