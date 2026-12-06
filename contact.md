@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://provision-types-eva-actively.trycloudflare.com
+- **URL:** https://radical-golf-interim-techrepublic.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-03T22:26:18.585Z
+- **Updated (UTC):** 2026-12-06T01:26:20.683Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
