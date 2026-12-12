@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://garbage-alleged-finals-surf.trycloudflare.com
+- **URL:** https://refers-theology-lived-identification.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-12T07:32:54.427Z
+- **Updated (UTC):** 2026-12-12T07:43:28.892Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
