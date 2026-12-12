@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://tournaments-functionality-vermont-europe.trycloudflare.com
+- **URL:** https://conduct-emperor-throws-tobacco.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-12T07:17:54.145Z
+- **Updated (UTC):** 2026-12-12T07:19:32.014Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
