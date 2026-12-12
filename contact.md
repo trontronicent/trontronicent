@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://kick-fabulous-print-phenomenon.trycloudflare.com
+- **URL:** https://tournaments-functionality-vermont-europe.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-12T07:15:48.478Z
+- **Updated (UTC):** 2026-12-12T07:17:54.145Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
