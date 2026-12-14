@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://transparent-poker-lift-eugene.trycloudflare.com
+- **URL:** https://empty-separate-compliance-remains.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-13T09:20:49.668Z
+- **Updated (UTC):** 2026-12-14T09:02:33.107Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
