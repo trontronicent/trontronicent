@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://installation-shoot-contractors-radio.trycloudflare.com
+- **URL:** https://shannon-safely-rental-consist.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-14T10:05:44.532Z
+- **Updated (UTC):** 2026-12-14T10:16:40.335Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
