@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://depend-newfoundland-garage-geographic.trycloudflare.com
+- **URL:** https://transit-cattle-salvador-incentives.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-14T10:49:15.715Z
+- **Updated (UTC):** 2026-12-14T11:56:58.691Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
