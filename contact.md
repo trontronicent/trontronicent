@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://empty-separate-compliance-remains.trycloudflare.com
+- **URL:** https://asbestos-player-serial-bucks.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-14T09:02:33.107Z
+- **Updated (UTC):** 2026-12-14T09:03:52.919Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
