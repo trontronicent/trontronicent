@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://lead-passengers-crm-viewpicture.trycloudflare.com
+- **URL:** https://biblical-commodity-atom-mini.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-16T09:11:03.738Z
+- **Updated (UTC):** 2026-12-19T11:01:50.957Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
