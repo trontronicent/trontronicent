@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://usc-fraction-basis-dennis.trycloudflare.com
+- **URL:** https://anybody-johnny-llc-gif.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-20T10:26:48.082Z
+- **Updated (UTC):** 2026-12-20T10:40:41.374Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
