@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://sys-conjunction-enclosed-speakers.trycloudflare.com
+- **URL:** https://pensions-civilian-angeles-judicial.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-20T13:35:02.627Z
+- **Updated (UTC):** 2026-12-22T22:30:56.383Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
