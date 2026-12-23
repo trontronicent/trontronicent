@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://pensions-civilian-angeles-judicial.trycloudflare.com
+- **URL:** https://grid-cognitive-alpine-left.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-22T22:30:56.383Z
+- **Updated (UTC):** 2026-12-23T02:26:38.536Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
