@@ -30,10 +30,16 @@ Outside the Sanctuary I am **Reat Kay** (also @reatkay and rkayswiss): software 
 
 | Element | Mana Balance | Wizard's Observation |
 | :--- | :--- | :--- |
-| **JavaScript** | 🟧🟧🟧🟧⬜ **42%** | **THE FORBIDDEN SCRIPT.** I despise its lack of order, yet it flows through my scrolls like a Warp rift. |
-| **C#** | 🟩🟩🟩⬜⬜ **32%** | **THE DIVINE LOGIC.** This is my true domain. Solid, structured, and sanctified by the Omnissiah. |
-| **Python / ML** | 🟦🟦⬜⬜⬜ **15%** | **DIGITAL ALCHEMY.** Teaching the silicon to dream of electric sheep. |
-| **The Rest** | 🟪⬜⬜⬜⬜ **11%** | TypeScript, PowerShell, and CSS cantrips used to hold reality together. |
+| **Python / ML** | 🟦🟦🟦🟦⬜ **38%** | **DIGITAL ALCHEMY.** Teaching the silicon to dream of electric sheep. |
+| **JavaScript** | 🟧🟧🟧🟧⬜ **38%** | **THE FORBIDDEN SCRIPT.** I despise its lack of order, yet it flows through my scrolls like a Warp rift. |
+| **HTML / CSS** | 🟨⬜⬜⬜⬜ **8%** | **ILLUSION MAGIC.** Makes the chaos behind the curtain look intentional. |
+| **TypeScript** | 🟦⬜⬜⬜⬜ **5%** | **THE FORBIDDEN SCRIPT, IN CHAINS.** Same demon, but it signed a contract. |
+| **C++** | 🟥⬜⬜⬜⬜ **5%** | **BLOOD MAGIC.** Great power, and every pointer demands a sacrifice. |
+| **C#** | 🟩⬜⬜⬜⬜ **3%** | **THE DIVINE LOGIC.** Still my true domain. Most of it sleeps in vaults sealed by NDA, where GitHub cannot count it. |
+| **Java** | 🟫⬜⬜⬜⬜ **1%** | **ANCIENT RUNES.** Spoken only to convince Android TV. |
+| **The Rest** | 🟪⬜⬜⬜⬜ **2%** | PowerShell, Shell and Batch cantrips used to hold reality together. |
+
+*Last divination: December 2026, by code size on GitHub, public and private, without borrowed spells.*
 
 ---
 
