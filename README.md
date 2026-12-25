@@ -12,7 +12,7 @@ Outside the Sanctuary I am **Reat Kay** (also @reatkay and rkayswiss): software 
 *   🎬 **[Reat's Video Studio](https://rkayswiss.github.io/video-studio/)**: AI music videos on your own computer, cut on the beat. Free and [open source](https://github.com/trontronicent/reats-video-studio).
 *   🗺️ **[Reat's MapMaker](https://rkayswiss.github.io/mapmaker/)**: grows a fantasy world from a seed and draws it as an old chart.
 *   🚀 **[The Meridian](https://rkayswiss.github.io/the-meridian/)**: my 3D sci-fi series made in Blender, also on [YouTube](https://www.youtube.com/@TheMeridian3D).
-*   ⭐ **StellaREAT**: a star generator for Blender, still in the making.
+*   ⭐ **[StellaREAT](https://rkayswiss.github.io/stellareat/)**: a free star generator for Blender, now in beta. There is a [gallery](https://rkayswiss.github.io/stellareat/gallery/) too.
 *   🎧 **Music**: [Spotify](https://open.spotify.com/artist/0VVHch4AM20xWNIMrwiTav), plus two songs with live visuals: [A Little Weight](https://rkayswiss.github.io/a-little-weight/) and [Twenty Minutes](https://rkayswiss.github.io/twenty-minutes/).
 *   📷 **[Instagram](https://www.instagram.com/reatkay)**
 
