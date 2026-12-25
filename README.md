@@ -5,6 +5,19 @@
 
 ---
 
+### 🪪 The Wizard's True Name
+Outside the Sanctuary I am **Reat Kay** (also @reatkay and rkayswiss): software engineer, machine learning engineer, music producer and DJ from Switzerland.
+
+*   🛰️ **[My 3D space station](https://rkayswiss.github.io/)**: the home of everything below. You can fly through it in the browser, or read [about me](https://rkayswiss.github.io/about/) instead.
+*   🎬 **[Reat's Video Studio](https://rkayswiss.github.io/video-studio/)**: AI music videos on your own computer, cut on the beat. Free and [open source](https://github.com/trontronicent/reats-video-studio).
+*   🗺️ **[Reat's MapMaker](https://rkayswiss.github.io/mapmaker/)**: grows a fantasy world from a seed and draws it as an old chart.
+*   🚀 **[The Meridian](https://rkayswiss.github.io/the-meridian/)**: my 3D sci-fi series made in Blender, also on [YouTube](https://www.youtube.com/@TheMeridian3D).
+*   ⭐ **StellaREAT**: a star generator for Blender, still in the making.
+*   🎧 **Music**: [Spotify](https://open.spotify.com/artist/0VVHch4AM20xWNIMrwiTav), plus two songs with live visuals: [A Little Weight](https://rkayswiss.github.io/a-little-weight/) and [Twenty Minutes](https://rkayswiss.github.io/twenty-minutes/).
+*   📷 **[Instagram](https://www.instagram.com/reatkay)**
+
+---
+
 ### 🔮 The Forbidden Lore
 *   **Alignment**: Chaotic Wizard (with a +10 modifier to "It works on my machine").
 *   **Current Quest**: Engineering the **Machine Spirit** while trying to reach Warp 9 on a local server.
