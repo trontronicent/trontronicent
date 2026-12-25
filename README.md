@@ -6,7 +6,7 @@
 ---
 
 ### 🪪 The Wizard's True Name
-Outside the Sanctuary I am **Reat Kay** (also @reatkay and rkayswiss): software engineer, machine learning engineer, music producer and DJ from Switzerland.
+Outside the Sanctuary I am **Reat Kay** (also @reatkay and rkayswiss): software engineer, machine learning engineer, music producer and DJ from Switzerland. **Reat Kay is the creative identity of Reto Kummer.** This GitHub account, [trontronicent](https://github.com/trontronicent), is part of the same online presence.
 
 *   🛰️ **[My 3D space station](https://rkayswiss.github.io/)**: the home of everything below. You can fly through it in the browser, or read [about me](https://rkayswiss.github.io/about/) instead.
 *   🎬 **[Reat's Video Studio](https://rkayswiss.github.io/video-studio/)**: AI music videos on your own computer, cut on the beat. Free and [open source](https://github.com/trontronicent/reats-video-studio).
