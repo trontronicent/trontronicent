@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://losing-nominated-zoo-seasonal.trycloudflare.com
+- **URL:** https://assuming-calibration-exclusive-get.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-23T05:41:54.266Z
+- **Updated (UTC):** 2026-12-26T09:38:38.123Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
