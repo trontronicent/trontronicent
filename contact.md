@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://disabilities-where-broadway-tvs.trycloudflare.com
+- **URL:** https://schema-banner-foreign-hardware.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T15:39:31.840Z
+- **Updated (UTC):** 2026-12-29T16:41:37.686Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
