@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://congress-pts-thanksgiving-limited.trycloudflare.com
+- **URL:** https://complications-advertising-titles-near.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T20:45:27.378Z
+- **Updated (UTC):** 2026-12-29T20:47:05.858Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
