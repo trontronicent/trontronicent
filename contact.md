@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://slow-pollution-beneath-quote.trycloudflare.com
+- **URL:** https://eagle-mission-simpsons-attended.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T19:40:34.229Z
+- **Updated (UTC):** 2026-12-29T19:42:11.720Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
