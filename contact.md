@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://breakdown-iii-foster-crossing.trycloudflare.com
+- **URL:** https://minerals-flip-meter-seo.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T15:26:12.195Z
+- **Updated (UTC):** 2026-12-29T15:28:03.877Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
