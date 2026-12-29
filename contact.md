@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://leather-observation-ballot-studio.trycloudflare.com
+- **URL:** https://derby-districts-gossip-webcast.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T18:23:28.003Z
+- **Updated (UTC):** 2026-12-29T19:25:50.081Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
