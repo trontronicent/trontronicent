@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://grab-performances-glass-castle.trycloudflare.com
+- **URL:** https://show-radiation-construction-seas.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T19:32:22.956Z
+- **Updated (UTC):** 2026-12-29T19:34:01.918Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
