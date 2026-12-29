@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://minerals-flip-meter-seo.trycloudflare.com
+- **URL:** https://dried-dial-stored-framed.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T15:28:03.877Z
+- **Updated (UTC):** 2026-12-29T15:29:42.863Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
