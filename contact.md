@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://promotions-jet-defines-dimensional.trycloudflare.com
+- **URL:** https://criterion-antivirus-publishing-corporation.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T15:36:14.554Z
+- **Updated (UTC):** 2026-12-29T15:37:52.465Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
