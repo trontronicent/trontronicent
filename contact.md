@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://foundation-tramadol-viruses-leg.trycloudflare.com
+- **URL:** https://satin-mineral-dig-blessed.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T18:08:25.303Z
+- **Updated (UTC):** 2026-12-29T18:10:06.269Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
