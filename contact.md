@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://show-radiation-construction-seas.trycloudflare.com
+- **URL:** https://outlets-jacket-roles-investigation.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T19:34:01.918Z
+- **Updated (UTC):** 2026-12-29T19:35:41.220Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
