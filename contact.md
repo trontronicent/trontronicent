@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://referral-forbes-bandwidth-diagnostic.trycloudflare.com
+- **URL:** https://disco-casting-becomes-recognition.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T15:16:15.403Z
+- **Updated (UTC):** 2026-12-29T15:17:53.701Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
