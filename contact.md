@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://katie-sister-deal-cant.trycloudflare.com
+- **URL:** https://favor-grant-belle-talked.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T16:58:08.972Z
+- **Updated (UTC):** 2026-12-29T16:59:46.802Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
