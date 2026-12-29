@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://copy-contribute-featured-generous.trycloudflare.com
+- **URL:** https://threatened-healthy-advertisement-arch.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T16:44:54.646Z
+- **Updated (UTC):** 2026-12-29T16:46:32.441Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
