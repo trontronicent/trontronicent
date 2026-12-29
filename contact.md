@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://eagle-mission-simpsons-attended.trycloudflare.com
+- **URL:** https://cleanup-away-presently-ton.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T19:42:11.720Z
+- **Updated (UTC):** 2026-12-29T19:43:49.362Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
