@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://outlets-jacket-roles-investigation.trycloudflare.com
+- **URL:** https://focusing-temperatures-different-divorce.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-29T19:35:41.220Z
+- **Updated (UTC):** 2026-12-29T19:37:19.096Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
