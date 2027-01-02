@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://separation-downloaded-continent-join.trycloudflare.com
+- **URL:** https://technologies-isbn-chair-enter.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2026-12-31T14:58:00.537Z
+- **Updated (UTC):** 2027-01-02T01:22:08.582Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
