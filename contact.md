@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://supervisor-shine-educators-acm.trycloudflare.com
+- **URL:** https://social-seminars-local-ellis.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T08:01:53.349Z
+- **Updated (UTC):** 2027-01-02T08:17:59.635Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
