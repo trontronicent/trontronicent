@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://sizes-leave-facial-survival.trycloudflare.com
+- **URL:** https://emacs-gulf-monday-academics.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T08:39:10.547Z
+- **Updated (UTC):** 2027-01-02T08:41:03.376Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
