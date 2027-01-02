@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://extended-birth-nokia-jefferson.trycloudflare.com
+- **URL:** https://supervisor-shine-educators-acm.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T07:55:31.741Z
+- **Updated (UTC):** 2027-01-02T08:01:53.349Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
