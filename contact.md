@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://elect-shaft-blair-portable.trycloudflare.com
+- **URL:** https://struct-necessarily-both-shipments.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T09:25:11.370Z
+- **Updated (UTC):** 2027-01-02T09:46:21.707Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
