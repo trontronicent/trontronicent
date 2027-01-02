@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://prospective-variance-conference-scripting.trycloudflare.com
+- **URL:** https://cave-ccd-stuffed-meetings.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T10:21:30.904Z
+- **Updated (UTC):** 2027-01-02T10:23:16.982Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
