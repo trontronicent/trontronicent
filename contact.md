@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://pleasant-alex-cafe-peaceful.trycloudflare.com
+- **URL:** https://blast-personal-buffer-advances.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T10:00:52.597Z
+- **Updated (UTC):** 2027-01-02T10:04:06.044Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
