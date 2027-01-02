@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://casual-boxed-correspondence-preview.trycloudflare.com
+- **URL:** https://sensitivity-moscow-thumbnail-maple.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T08:26:33.337Z
+- **Updated (UTC):** 2027-01-02T08:30:40.259Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
