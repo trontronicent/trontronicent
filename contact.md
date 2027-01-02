@@ -1,7 +1,7 @@
 # The Gateway — Live Endpoint
 
-- **URL:** https://social-seminars-local-ellis.trycloudflare.com
+- **URL:** https://casual-boxed-correspondence-preview.trycloudflare.com
 - **Status:** ONLINE
-- **Updated (UTC):** 2027-01-02T08:17:59.635Z
+- **Updated (UTC):** 2027-01-02T08:26:33.337Z
 
 > Automatically maintained by **The Gateway** tunnel supervisor.
